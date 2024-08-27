@@ -10,7 +10,7 @@ Via thunderbolt this captures HDMI or SDI signals. You can also use embedded aud
 SDI capture over USB with Loop out
 
 # Audio Capture
-##Zoom AMS-24
+## Zoom AMS-24
 [Sweetwater Link](https://www.sweetwater.com/store/detail/AMS24--zoom-ams-24-audio-interface)
 This is the goldilocks audio interface in our opinion. It's 2x Inputs and 4x Outputs. Great for programmers, connecting to IEM's and a local speaker. The inputs are XLR 1/4" Combo so you can take either in and easily connect to any port on an SR-112. It has two separate volume knobs for the two stereo output. it has 1/4" and 1/8" output. It can power over USB, no external PSU. 
 
