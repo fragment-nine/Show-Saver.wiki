@@ -6,7 +6,7 @@
 4. You will then need to route which channels contain timecode and program audio
 5. Fill in the Track Master with the timecode start points for all your sections. (Make sure the start point is BEFORE the first frame of timecode that will hit. If pre-roll happens 2 seconds before the hour mark, make sure it is at least one frame before the first received frame)
 6. Set the record folder or your files will go nowhere
-7. Toggle on or off the files that you want to record. Your options are:
+7. Toggle on or off the files that you want to record. You can record all 4 simultaneously if desired. Your options are:
 * Short PGM - Files are broken up per song, timecode is burned into the video but only program audio is tracked to the file
 * Short TC - Same video behavior but with TC on the left channel and PGM on the right
 * Long PGM - Same as short but the file does not stop between songs. This is useful to get a full show recording or capture transitions. It will stop 3 hours after no timecode or when you press manual stop.
